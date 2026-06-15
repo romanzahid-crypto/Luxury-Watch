@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout</title>
+
+<link rel="stylesheet" href="style.css">
+
+
+<style>
+.checkout-box{
+    width:60%;
+    margin:50px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+}
+
+.place-btn{
+    width:100%;
+    padding:15px;
+    background:green;
+    color:white;
+    border:none;
+    cursor:pointer;
+    font-size:18px;
+}
+</style>
+
+</head>
+<body>
+
+<h1 style="text-align:center;">Checkout Page</h1>
+
+<div class="checkout-box">
+
+<h2>Billing Details</h2>
+
+<input type="text" id="name" placeholder="Full Name">
+<input type="email" id="email" placeholder="Email">
+<input type="text" id="address" placeholder="Address">
+<input type="text" id="phone" placeholder="Phone Number">
+
+<h3>Order Summary</h3>
+
+<div id="order-summary"></div>
+
+<h3>Total: $<span id="total"></span></h3>
+
+<button class="place-btn" onclick="placeOrder()">
+Place Order
+</button>
+
+</div>
+
+<script>
+
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+let summary = document.getElementById("order-summary");
+let total = 0;
+
+cart.forEach(item => {
+
+total += item.price * item.quantity;
+
+summary.innerHTML += `
+<p>${item.name} x ${item.quantity} = $${item.price * item.quantity}</p>
+`;
+
+});
+
+document.getElementById("total").innerText = total;
+
+function placeOrder(){
+
+let name = document.getElementById("name").value;
+
+if(name === ""){
+alert("Please fill details");
+return;
+}
+
+localStorage.removeItem("cart");
+
+alert("Order Placed Successfully!");
+
+window.location.href = "index.html";
+
+}
+
+</script>
+
+</body>
+</html>

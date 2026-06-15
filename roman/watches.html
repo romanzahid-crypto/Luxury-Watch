@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watches Collection</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo">Luxury Watch</div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="watches.html">Watches</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="checkout.html">Checkout Page</a></li>
+            
+
+            <li>
+                <a href="cart.html">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<section class="featured">
+
+    <h2>Our Watches Collection</h2>
+
+    <div class="products">
+
+        <!-- Product 1 -->
+        <div class="card">
+<img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=500">            <h3>Rolex Submariner</h3>
+            <p>$499</p>
+
+            <button class="cart-btn"
+            onclick="addToCart('Rolex Submariner',499, 
+            'https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=500'
+            )">
+            Add to Cart
+            </button>
+
+            <button class="buy-btn">
+            Buy Now
+            </button>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=500">
+            <h3>Apple Smart Watch</h3>
+            <p>$199</p>
+
+           <button class="cart-btn"
+         onclick="addToCart(
+         'Apple Smart Watch',
+         199,
+         'https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=500'
+        )">
+        Add To Cart
+</button>
+
+            <button class="buy-btn">
+            Buy Now
+            </button>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="card">
+            <img src=https://gold-watches.gr/pub/media/catalog/product/cache/39351572c5f426810b582791ac6ec047/a/7/a7391c1f-05b9-496b-8a02-d10a7476f01a.png>
+            <h3>Omega Classic</h3>
+            <p>$399</p>
+
+            <button class="cart-btn"
+            onclick="addToCart('Omega Classic',399, 'https://gold-watches.gr/pub/media/catalog/product/cache/39351572c5f426810b582791ac6ec047/a/7/a7391c1f-05b9-496b-8a02-d10a7476f01a.png' )">
+            Add to Cart
+            </button>
+
+            <button class="buy-btn">
+            Buy Now
+            </button>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1508057198894-247b23fe5ade?w=500">
+            <h3>Casio G-Shock</h3>
+            <p>$149</p>
+
+            <button class="cart-btn"
+            onclick="addToCart('Casio G-Shock',149, 'https://images.unsplash.com/photo-1508057198894-247b23fe5ade?w=500')">
+            Add to Cart
+            </button>
+
+            <button class="buy-btn">
+            Buy Now
+            </button>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1612817159949-195b6eb9e31a?w=500">
+            <h3>Tissot PRX</h3>
+            <p>$299</p>
+
+            <button class="cart-btn"
+            onclick="addToCart('Tissot PRX',299, 'https://images.unsplash.com/photo-1612817159949-195b6eb9e31a?w=500')">
+            Add to Cart
+            </button>
+
+            <button class="buy-btn">
+            Buy Now
+            </button>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=500">
+            <h3>Tag Heuer Carrera</h3>
+            <p>$599</p>
+
+            <button class="cart-btn"
+            onclick="addToCart('Tag Heuer Carrera',599, 'https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=500')">
+            Add to Cart
+            </button>
+
+            <button class="buy-btn">
+            Buy Now
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

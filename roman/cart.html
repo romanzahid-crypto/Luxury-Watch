@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cart</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<section class="featured">
+
+<h1>Your Shopping Cart</h1>
+
+<div id="cart-items"></div>
+
+<h2>Grand Total: $<span id="total-price">0</span></h2>
+
+<a href="checkout.html">
+<button class="buy-btn">
+Proceed To Checkout
+</button>
+</a>
+
+</section>
+
+<script>
+
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+let cartItems = document.getElementById("cart-items");
+
+let total = 0;
+
+function displayCart(){
+
+cartItems.innerHTML="";
+
+total=0;
+
+cart.forEach((item,index)=>{
+
+total += item.price * item.quantity;
+
+cartItems.innerHTML += `
+
+<div class="card">
+
+<img src="${item.image}">
+
+<h3>${item.name}</h3>
+
+<p>$${item.price}</p>
+
+<p>Quantity : ${item.quantity}</p>
+
+<button class="cart-btn"
+onclick="increaseQuantity(${index})">
++
+</button>
+
+<button class="cart-btn"
+onclick="decreaseQuantity(${index})">
+-
+</button>
+
+<button class="cart-btn"
+onclick="removeItem(${index})">
+Remove
+</button>
+
+</div>
+
+`;
+
+});
+
+document.getElementById("total-price").innerText = total;
+
+}
+
+function increaseQuantity(index){
+
+cart[index].quantity++;
+
+localStorage.setItem("cart",JSON.stringify(cart));
+
+displayCart();
+
+}
+
+function decreaseQuantity(index){
+
+if(cart[index].quantity>1){
+
+cart[index].quantity--;
+
+}else{
+
+cart.splice(index,1);
+
+}
+
+localStorage.setItem("cart",JSON.stringify(cart));
+
+displayCart();
+
+}
+
+function removeItem(index){
+
+cart.splice(index,1);
+
+localStorage.setItem("cart",JSON.stringify(cart));
+
+displayCart();
+
+}
+
+displayCart();
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Watch Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+    <nav>
+        <div class="logo">Luxury Watch</div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="watches.html">Watches</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="checkout.html">Checkout Page</a></li>
+            
+            <li>
+                <a href="cart.html">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Luxury Watches Collection</h1>
+        <p>Discover premium watches with timeless elegance.</p>
+        <a href="watches.html" class="btn">Shop Now</a>
+    </div>
+</section>
+
+<!-- Featured Products -->
+<section class="featured">
+    <h2>Featured Watches</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=500" alt="Watch">
+            <h3>Rolex Submariner</h3>
+            <p>$499</p>
+            <button class="btn" onclick="addToCart('Rolex Submariner', 499, 'https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=500')">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=500" alt="Watch">
+            <h3>Smart Watch</h3>
+            <p>$199</p>
+            <button class="btn" onclick="addToCart('Smart Watch', 199, 'https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=500')">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?w=500" alt="Watch">
+            <h3>Omega Classic</h3>
+            <p>$399</p>
+            <button class="btn" onclick="addToCart('Omega Classic', 399, 'https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?w=500')">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://ontimecollection.com.pk/wp-content/uploads/2023/01/T137.407.11.091.00_zStore_1.webp" alt="Tissot PRX"> 
+            <h3>Tissot PRX</h3>
+            <p>$299</p>
+            <button class="btn" onclick="addToCart('Tissot PRX', 299, 'images/tissot.png')">Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
